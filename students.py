@@ -12,5 +12,6 @@ with open ("student.csv") as file:
 def get_home(student):
     return student["home"]
 
+print (students)
 for student in sorted(students, key=lambda student:student ["name"]):
     print(f"{student['name']} is in {student['home']}")

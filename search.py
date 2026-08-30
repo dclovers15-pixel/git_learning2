@@ -16,9 +16,7 @@ def get_artworks(query, limit):
         content = response.json()
         return [artwork["title"] for artwork in content["data"]]
     except requests.HTTPError:
-        return []
-
-
+        return[]
 print("Error: Unable to fetch artworks from the API.")
 
 
